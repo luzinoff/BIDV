@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 50000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "STANISLAV BOKAREV",
+  "transaction_at": "2026-11-29T17:04:09",
+  "reference_number": "02009704881129170409202696v2535403"
+}
