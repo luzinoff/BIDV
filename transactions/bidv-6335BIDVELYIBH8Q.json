@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 41000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HKD COM NHA ZOZO",
+  "transaction_at": "2026-12-01T17:07:16",
+  "reference_number": "6335BIDVELYIBH8Q"
+}
