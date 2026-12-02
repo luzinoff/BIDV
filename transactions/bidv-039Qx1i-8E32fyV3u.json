@@ -1,0 +1,8 @@
+{
+  "transaction_type": "within_bidv_transfer",
+  "amount_vnd": 1200000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "KOVALEVA TATIANA",
+  "transaction_at": "2026-12-02T14:25:02",
+  "reference_number": "039Qx1i-8E32fyV3u"
+}
