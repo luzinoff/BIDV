@@ -1,0 +1,8 @@
+{
+  "transaction_type": "within_bidv_transfer",
+  "amount_vnd": 10000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "DOAN HUY CHUONG",
+  "transaction_at": "2026-12-02T17:57:02",
+  "reference_number": "039wqha-8E3GYpkVv"
+}
