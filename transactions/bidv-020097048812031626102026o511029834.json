@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 337000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "CTY TNHH DIDAMAX",
+  "transaction_at": "2026-12-03T16:26:10",
+  "reference_number": "020097048812031626102026o511029834"
+}
