@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 35000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "MAI THE CHINH",
+  "transaction_at": "2026-12-04T13:07:13",
+  "reference_number": "0200970488120413071320264l0m249324"
+}
