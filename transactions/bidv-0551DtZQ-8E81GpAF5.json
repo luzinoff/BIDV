@@ -1,0 +1,8 @@
+{
+  "transaction_type": "within_bidv_transfer",
+  "amount_vnd": 30000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "CONG TY TNHH THUONG MAI VA DICH VU NGOC THACH 205 NTT",
+  "transaction_at": "2026-12-05T20:56:56",
+  "reference_number": "0551DtZQ-8E81GpAF5"
+}
