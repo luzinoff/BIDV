@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 30000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "CT XANG DAU QUAN DOI KHU VUC 3",
+  "transaction_at": "2026-12-05T15:26:54",
+  "reference_number": "020097048812051526532026pt6t722278"
+}
