@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 2000000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "NGUYEN THI TRI",
+  "transaction_at": "2026-12-07T15:06:34",
+  "reference_number": "6341BIDVELQJB15W"
+}
