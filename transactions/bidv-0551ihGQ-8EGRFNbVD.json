@@ -1,0 +1,8 @@
+{
+  "transaction_type": "qr_pay",
+  "amount_vnd": 132300,
+  "recipient_type": "merchant",
+  "recipient_name": "VIETTEL TELECOM",
+  "transaction_at": "2026-12-11T09:46:56",
+  "reference_number": "0551ihGQ-8EGRFNbVD"
+}
