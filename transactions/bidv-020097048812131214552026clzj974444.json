@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 40000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HKD NHA HANG KHANH KAT",
+  "transaction_at": "2026-12-13T12:14:55",
+  "reference_number": "020097048812131214552026clzj974444"
+}
