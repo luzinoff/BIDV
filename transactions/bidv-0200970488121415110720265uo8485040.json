@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 70000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "DOAN THI PHUONG",
+  "transaction_at": "2026-12-14T15:11:07",
+  "reference_number": "0200970488121415110720265uo8485040"
+}
