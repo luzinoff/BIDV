@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 10000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "CO SO NHANG KIM NGAN_HO LE THUY",
+  "transaction_at": "2026-12-14T17:18:41",
+  "reference_number": "6348BIDVELQ79XDN"
+}
