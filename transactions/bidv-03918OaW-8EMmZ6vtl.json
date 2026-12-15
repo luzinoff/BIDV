@@ -1,0 +1,8 @@
+{
+  "transaction_type": "within_bidv_transfer",
+  "amount_vnd": 50000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "BOLSHAKOV ANDREI",
+  "transaction_at": "2026-12-15T13:52:27",
+  "reference_number": "03918OaW-8EMmZ6vtl"
+}
