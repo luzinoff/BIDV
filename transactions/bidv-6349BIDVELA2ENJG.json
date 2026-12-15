@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 80000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "DINH THE SANG",
+  "transaction_at": "2026-12-15T17:25:09",
+  "reference_number": "6349BIDVELA2ENJG"
+}
