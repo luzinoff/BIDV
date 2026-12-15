@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 79000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "Xang Dau Cuong Thinh",
+  "transaction_at": "2026-12-15T20:37:27",
+  "reference_number": "020097048812152037272026x43a165085"
+}
