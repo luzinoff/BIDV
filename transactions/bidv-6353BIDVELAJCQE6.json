@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 14000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "NGUYEN DINH TIEM",
+  "transaction_at": "2026-12-19T16:54:58",
+  "reference_number": "6353BIDVELAJCQE6"
+}
