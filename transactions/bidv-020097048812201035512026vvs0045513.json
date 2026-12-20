@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 40000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "TRUONG NGUYEN THANH LOAN",
+  "transaction_at": "2026-12-20T10:35:51",
+  "reference_number": "020097048812201035512026vvs0045513"
+}
