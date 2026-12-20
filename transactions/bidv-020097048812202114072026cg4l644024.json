@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 10000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HKD TRAI CAY THUY 83 SINH TO TRAI CAY TH",
+  "transaction_at": "2026-12-20T21:14:07",
+  "reference_number": "020097048812202114072026cg4l644024"
+}
