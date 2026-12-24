@@ -1,0 +1,8 @@
+{
+  "transaction_type": "card_payment",
+  "amount_vnd": 300000,
+  "recipient_type": "merchant",
+  "recipient_name": "GOOGLE*CLOUD SX9J2P",
+  "transaction_at": "2026-12-24T11:12:39",
+  "reference_number": "905457"
+}
