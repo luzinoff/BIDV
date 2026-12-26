@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 52000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HO KINH DOANH 1990 HOMESTYLE BISTRO NT",
+  "transaction_at": "2026-12-26T14:48:58",
+  "reference_number": "020097048812261448582026w2rf084920"
+}
