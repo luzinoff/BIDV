@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 30000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HKD TRAI CAY HIEN ANH",
+  "transaction_at": "2026-12-28T15:10:43",
+  "reference_number": "6362BIDVELB2NP2N"
+}
