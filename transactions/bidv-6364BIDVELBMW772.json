@@ -1,0 +1,8 @@
+{
+  "transaction_type": "interbank_transfer",
+  "amount_vnd": 193000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "HO KINH DOANH NGOC TRANG",
+  "transaction_at": "2026-12-30T21:27:14",
+  "reference_number": "6364BIDVELBMW772"
+}
