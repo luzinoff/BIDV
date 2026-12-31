@@ -27,7 +27,8 @@ TRANSACTIONS_DIR = "transactions"
 BYBIT_STATE_FILE_NAME = "processed_uids_bybit.json"
 BYBIT_DIR = "bybit"
 BYBIT_DEFAULT_FOLDER = "Bybit"
-BYBIT_DEFAULT_SENDER = "noreply@email-service.bybit.com"
+# 31.12.2026: часть писем «ордер выполнен» Bybit шлёт с notification@notification-2.bybit.com
+BYBIT_DEFAULT_SENDER = "noreply@email-service.bybit.com,notification@notification-2.bybit.com"
 CONNECT_ATTEMPTS = 3
 CONNECT_PAUSE_SECONDS = 15
 
