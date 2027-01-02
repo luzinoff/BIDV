@@ -1,0 +1,8 @@
+{
+  "transaction_type": "within_bidv_transfer",
+  "amount_vnd": 33000,
+  "recipient_type": "beneficiary",
+  "recipient_name": "CN NHA TRANG CONG TY TNHH VIET Y HA NOICENTER",
+  "transaction_at": "2027-01-02T20:27:45",
+  "reference_number": "055o32C-8Eoa1Vz3g"
+}
